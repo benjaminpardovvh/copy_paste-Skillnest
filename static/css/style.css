@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.imagen img {
+    height: 130px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.contenedor_izquierdo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.botones {
+    display: flex;
+    flex-direction: row;
+    padding: 50px;
+    justify-content: space-between;
+    gap: 13px;
+}
+
+.otros {
+    position: fixed;
+}
+
+.container {
+    padding: 2%;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notificaciones {
+    text-align: center;
+    padding: 10px;
+    outline: solid 1px cyan;
+    border-radius: 5px;
+}
+
+.nombre {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.icono {
+    background-color: blue;
+    display: flex;
+    border-radius: 50%;
+    align-items: center;
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+}
+
+.contenedor_conteniendo{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.barra {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.apartado {
+font-size: 11px;
+}
+
+.cursos{
+    display: flex;
+    flex-direction: row;
+}
+
+.curso {
+display: flex;
+flex-direction: column;
+}
