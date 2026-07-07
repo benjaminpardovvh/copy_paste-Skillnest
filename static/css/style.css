@@ -33,6 +33,22 @@
 
 .otros {
     position: fixed;
+    left: 1025px;
+}
+
+.oscuro {
+    border-radius: 50%;
+    padding: 10px;
+    border: none;
+    background-color: rgb(57, 37, 0);
+}
+
+.salir {
+    border: none;
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
 }
 
 .container {
@@ -69,7 +85,7 @@
     font-size: 20px;
 }
 
-.contenedor_conteniendo{
+.contenedor_conteniendo {
     display: flex;
     flex-direction: row;
     gap: 20px;
@@ -79,19 +95,37 @@
 .barra {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 14px;
+    font-size: 14px;
+    color: #2b2b2b;
 }
 
 .apartado {
-font-size: 11px;
+    font-size: 12px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+
 }
 
-.cursos{
+.apartado:hover {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+.cursos {
     display: flex;
     flex-direction: row;
+    gap: 20px;
 }
 
 .curso {
-display: flex;
-flex-direction: column;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 8px;
+}
+
+.imagen_cursos img {
+    height: 240px;
+    width: 360px;
 }
